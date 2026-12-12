@@ -1,0 +1,11 @@
+{
+  "neo-ralph-loop": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python scripts/ralph_stop_hook.py",
+        "timeout": 60
+      }
+    ]
+  }
+}

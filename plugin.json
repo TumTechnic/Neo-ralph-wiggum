@@ -1,0 +1,15 @@
+{
+  "name": "neo-ralph-wiggum",
+  "displayName": "Neo ralph-wiggum",
+  "version": "1.0.0",
+  "description": "Neo (full Antigravity support): Autonomous iterative dev loop with Stop-hook verification gates, promise detection, and iteration limits.",
+  "disabled": true,
+  "suggestedPrompts": [
+    "Start a Ralph loop to make the test suite pass, gated by --verify \"pytest\" and max 10 iterations",
+    "Run an iterative Ralph loop to refactor the module until <promise>REFACTORED</promise> and tests pass",
+    "Check status or cancel the active Ralph loop in this workspace"
+  ],
+  "author": "Neo Antigravity Ports (based on Ralph Wiggum / ralph-loop)",
+  "repository": "https://github.com/TumTechnic/Neo-ralph-wiggum",
+  "homepage": "https://github.com/TumTechnic/Neo-ralph-wiggum"
+}
